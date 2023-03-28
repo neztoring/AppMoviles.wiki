@@ -11,4 +11,4 @@
 # Sprint 2
 # Sprint 3
 
-[backlog]: https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Backend-Grupo02/wiki
+[reglas]: https://github.com/neztoring/AppMoviles/wiki/Reglas-de-Trabajo
