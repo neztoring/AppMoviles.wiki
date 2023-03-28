@@ -12,6 +12,6 @@
 # Sprint 2
 # Sprint 3
 
-[home] : https://github.com/neztoring/AppMoviles/wiki
+[home]: https://github.com/neztoring/AppMoviles/wiki
 [reglas]: https://github.com/neztoring/AppMoviles/wiki/Reglas-de-Trabajo
 [backlog]: https://github.com/neztoring/AppMoviles/wiki/Backlog
