@@ -5,7 +5,7 @@
 * [Backlog][backlog]
 * [Puntos de Historia de Usuario][puntosHU]
 * [Listado de Tareas][listadoTareas]
-* [Diseño UX/UI][diseño]
+* [Diseño UX/UI][Diseño-UX-UI]
 * [Reunion Semana 1][metting1]
 * [Reunion Semana 2][metting2]
 # Sprint 1
