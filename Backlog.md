@@ -18,3 +18,15 @@ Las historias relacionadas para la aplicación de ¨App Vinilos¨ se encuentran 
 | HU13 | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas. |
 | HU14 | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información. |
 | HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información |
+
+
+El equipo a definido que para los 3 primeros Sprints se deben desarrollar las siguientes historias:
+
+* HU01
+* HU02
+* HU03
+* HU04
+* HU07
+* HU08
+* HU10
+* HU15
