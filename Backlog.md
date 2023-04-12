@@ -30,3 +30,32 @@ El equipo a definido que para los 3 primeros Sprints se deben desarrollar las si
 * HU08
 * HU10
 * HU15
+
+## Distribución de tareas por sprint
+### Sprint 1
+Total Puntos: 11
+> HU01 - 3 puntos
+>
+> HU03 - 3 puntos
+>
+> HU16 - 1 punto
+>
+> HU17 - 2 puntos
+>
+> HU18 - 2 puntos
+
+### Sprint 2
+Total Puntos: 13
+> HU02 - 3 puntos
+>
+> HU07 - 5 puntos
+>
+> HU08 - 5 puntos
+
+### Sprint 3
+Total Puntos: 13
+> HU04 - 3 puntos
+>
+> HU10 - 5 puntos
+>
+> HU15 - 5 puntos
