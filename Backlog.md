@@ -1,5 +1,5 @@
 Las historias relacionadas para la aplicación de ¨App Vinilos¨ se encuentran a continuación:
-## Acuerdos
+## Backlog
 
 | Id | Nombre | Resumen |
 |--------------------------|----------------------------|----------------------------|
@@ -22,40 +22,44 @@ Las historias relacionadas para la aplicación de ¨App Vinilos¨ se encuentran 
 
 El equipo a definido que para los 3 primeros Sprints se deben desarrollar las siguientes historias:
 
-* HU01
-* HU02
-* HU03
-* HU04
-* HU07
-* HU08
-* HU10
-* HU15
+* [HU01](https://github.com/neztoring/AppMoviles/issues/1) Consultar catálogo de álbumes
+* [HU02](https://github.com/neztoring/AppMoviles/issues/8) Consultar la información detallada de un álbum
+* [HU03](https://github.com/neztoring/AppMoviles/issues/6) Consultar el listado de artistas
+* [HU04](https://github.com/neztoring/AppMoviles/issues/5) Consultar la información detallada de un artista
+* [HU07](https://github.com/neztoring/AppMoviles/issues/4) Crear un álbum
+* [HU08](https://github.com/neztoring/AppMoviles/issues/7) Asociar tracks con un álbum
+* [HU10](https://github.com/neztoring/AppMoviles/issues/2) Agregar artistas favoritos
+* [HU15](https://github.com/neztoring/AppMoviles/issues/3) Agregar un álbum a un artista
+
+Adicionalmente se crearon las historias para elegir el rol que usará la aplicación y los diferentes menú para cada rol:
+
+* [HU16](https://github.com/neztoring/AppMoviles/issues/49) Crear menú selección de rol
+* [HU17](https://github.com/neztoring/AppMoviles/issues/50) Crear menú de usuario
+* [HU18](https://github.com/neztoring/AppMoviles/issues/51) Crear menú de coleccionista
 
 ## Distribución de tareas por sprint
 ### Sprint 1
-Total Puntos: 11
-> HU01 - 3 puntos
->
-> HU03 - 3 puntos
->
-> HU16 - 1 punto
->
-> HU17 - 2 puntos
->
-> HU18 - 2 puntos
+|Historia| Puntos de Usuario | Asignado | 
+|--|--|--|
+| HU01 | 3 puntos | Mónica Bajonero |
+| HU03 | 3 puntos | Nicolás Gómez |
+| HU16 | 1 punto | Nestor Pérez |
+| HU17 | 2 puntos | Nestor Pérez |
+| HU18 | 2 puntos | Sebastián Becerra |
+| **Total** | **11 puntos** | |
 
 ### Sprint 2
-Total Puntos: 13
-> HU02 - 3 puntos
->
-> HU07 - 5 puntos
->
-> HU08 - 5 puntos
+|Historia| Puntos de Usuario| Asignado |
+|--|--|--|
+| HU02 | 3 puntos | |
+| HU07 | 5 puntos | |
+| HU08 | 5 puntos | |
+| **Total** | **13 puntos** | |
 
 ### Sprint 3
-Total Puntos: 13
-> HU04 - 3 puntos
->
-> HU10 - 5 puntos
->
-> HU15 - 5 puntos
+|Historia| Puntos de Usuario| Asignado |
+|--|--|--|
+| HU04 | 3 puntos | |
+| HU10 | 5 puntos | | 
+| HU15 | 5 puntos | |
+| **Total** | **13 puntos** | |
