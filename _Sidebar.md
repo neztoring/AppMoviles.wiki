@@ -16,3 +16,5 @@
 [reglas]: https://github.com/neztoring/AppMoviles/wiki/Reglas-de-Trabajo
 [backlog]: https://github.com/neztoring/AppMoviles/wiki/Backlog
 [puntosHU]: https://github.com/neztoring/AppMoviles/wiki/PuntosHU
+[metting1]: https://github.com/neztoring/AppMoviles/wiki/Meeting1
+[metting2]: https://github.com/neztoring/AppMoviles/wiki/Meeting2
