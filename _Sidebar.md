@@ -4,7 +4,7 @@
 * [Reglas de Trabajo][reglas]
 * [Backlog][backlog]
 * [Puntos de Historia de Usuario][puntosHU]
-* [Listado de tareas][Listado de tareas]
+* [Listado de tareas][https://github.com/neztoring/AppMoviles/wiki/Listado-de-tareas]
 * [Diseño UX/UI](Diseño-UX-UI)
 * [Reunion Semana 1][metting1]
 * [Reunion Semana 2][metting2]
