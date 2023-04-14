@@ -4,7 +4,7 @@
 * [Reglas de Trabajo][reglas]
 * [Backlog][backlog]
 * [Puntos de Historia de Usuario][puntosHU]
-* [Listado de Tareas][listadoTareas]
+* [Listado de HU y Tareas][https://github.com/users/neztoring/projects/4]
 * [Diseño UX/UI](Diseño-UX-UI)
 * [Reunion Semana 1][metting1]
 * [Reunion Semana 2][metting2]
