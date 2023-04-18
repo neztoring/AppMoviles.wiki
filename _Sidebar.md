@@ -9,6 +9,7 @@
 * [Reunion Semana 1][metting1]
 * [Reunion Semana 2][metting2]
 # Sprint 1
+* [Reunion Semana 3][metting3]
 # Sprint 2
 # Sprint 3
 
@@ -18,3 +19,4 @@
 [puntosHU]: https://github.com/neztoring/AppMoviles/wiki/PuntosHU
 [metting1]: https://github.com/neztoring/AppMoviles/wiki/Meeting1
 [metting2]: https://github.com/neztoring/AppMoviles/wiki/Meeting2
+[metting3]: https://github.com/neztoring/AppMoviles/wiki/Meeting3
