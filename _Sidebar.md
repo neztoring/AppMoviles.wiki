@@ -10,6 +10,7 @@
 * [Reunion Semana 2][metting2]
 # Sprint 1
 * [Reunion Semana 3][metting3]
+* [Diseño arquitectonico][arquitectura]
 # Sprint 2
 # Sprint 3
 
@@ -20,3 +21,4 @@
 [metting1]: https://github.com/neztoring/AppMoviles/wiki/Meeting1
 [metting2]: https://github.com/neztoring/AppMoviles/wiki/Meeting2
 [metting3]: https://github.com/neztoring/AppMoviles/wiki/Meeting3
+[arquitectura]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura
