@@ -8,6 +8,7 @@
 * [Diseño UX/UI](Diseño-UX-UI)
 * [Reunion Semana 1][metting1]
 * [Reunion Semana 2][metting2]
+* [Retrospectiva][retro1]
 # Sprint 1
 * [Reunion Semana 3][metting3]
 * [Reunion Semana 4][metting4]
@@ -26,3 +27,4 @@
 [arquitectura]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura
 [estrategia]: https://github.com/neztoring/AppMoviles/wiki/Estrategia-Pruebas
 [metting4]: https://github.com/neztoring/AppMoviles/wiki/Meeting4
+[retro1]: https://github.com/neztoring/AppMoviles/wiki/Retrospectiva1
