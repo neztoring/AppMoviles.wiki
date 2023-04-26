@@ -1,4 +1,4 @@
-**BORRADOR
+## **BORRADOR**
 
 Documento de estrategia de pruebas: [Estrategia de Pruebas.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/m_bajonero_uniandes_edu_co/EWmljNtl2_VBjR5i1FAfXs4B5wDE5EnkTdSJIfNYBVZ7iQ?e=Y5Zw9B)
 
