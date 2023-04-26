@@ -12,6 +12,7 @@
 * [Reunion Semana 3][metting3]
 * [Diseño arquitectonico][arquitectura]
 * [Estrategia de pruebas][estrategia]
+* [Reunion Semana 4][metting4]
 # Sprint 2
 # Sprint 3
 
@@ -24,3 +25,4 @@
 [metting3]: https://github.com/neztoring/AppMoviles/wiki/Meeting3
 [arquitectura]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura
 [estrategia]: https://github.com/neztoring/AppMoviles/wiki/Estrategia-Pruebas
+[metting4]: https://github.com/neztoring/AppMoviles/wiki/Meeting4
