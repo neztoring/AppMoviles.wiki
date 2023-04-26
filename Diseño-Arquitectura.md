@@ -2,8 +2,7 @@ En el diseño se tiene el diagrama de clases, así como un borrador del diagrama
 
 
 
-
-[DiseñoArquitectonico.docx](https://github.com/neztoring/AppMoviles/files/11335793/DisenoArquitectonico.docx)
+[DiseñoArquitectonico.docx](https://github.com/neztoring/AppMoviles/files/11336450/DisenoArquitectonico.docx)
 
 
 [Diseño Arquitectónico.pdf](https://github.com/neztoring/AppMoviles/files/11306110/Diseno.Arquitectonico.pdf)
