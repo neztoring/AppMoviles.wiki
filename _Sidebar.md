@@ -10,9 +10,9 @@
 * [Reunion Semana 2][metting2]
 # Sprint 1
 * [Reunion Semana 3][metting3]
+* [Reunion Semana 4][metting4]
 * [Diseño arquitectonico][arquitectura]
 * [Estrategia de pruebas][estrategia]
-* [Reunion Semana 4][metting4]
 # Sprint 2
 # Sprint 3
 
