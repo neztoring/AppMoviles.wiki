@@ -14,6 +14,7 @@
 * [Reunion Semana 4][metting4]
 * [Diseño arquitectonico][arquitectura]
 * [Estrategia de pruebas][estrategia]
+* [Documento de Pruebas][doc_pruebas_sprint1]
 * [APK][apk_sprint1]
 # Sprint 2
 # Sprint 3
@@ -30,3 +31,4 @@
 [metting4]: https://github.com/neztoring/AppMoviles/wiki/Meeting4
 [retro1]: https://github.com/neztoring/AppMoviles/wiki/Retrospectiva1
 [apk_sprint1]:https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-1
+[doc_pruebas_sprint1]:https://github.com/neztoring/AppMoviles/wiki/Documento-de-Pruebas
