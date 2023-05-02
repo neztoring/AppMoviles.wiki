@@ -23,7 +23,7 @@
 * [Diseño arquitectonico]
 * [Estrategia de pruebas]
 * [Documento de Pruebas]
-* [APK][apk_sprint1]
+* [APK]
 # Sprint 3
 
 [home]: https://github.com/neztoring/AppMoviles/wiki
