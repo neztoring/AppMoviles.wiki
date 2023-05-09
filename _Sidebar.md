@@ -20,6 +20,7 @@
 # Sprint 2
 * [Reunion Semana 5][metting5]
 * [Reunion Semana 6]
+* [Micro-Optimizaciones][micro-optimizaciones]
 * [Diseño arquitectonico]
 * [Estrategia de pruebas]
 * [Documento de Pruebas]
@@ -41,3 +42,4 @@
 [doc_pruebas_sprint1]:https://github.com/neztoring/AppMoviles/wiki/Documento-de-Pruebas
 [retro2]: https://github.com/neztoring/AppMoviles/wiki/Retrospectiva2
 [metting5]: https://github.com/neztoring/AppMoviles/wiki/Meeting5
+[micro-optimizaciones]: https://github.com/neztoring/AppMoviles/wiki/Micro-Otimizaciones
