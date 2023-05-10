@@ -28,5 +28,11 @@
 
 
 **3. Consumo de Memoria de la app**
+
+3.1. **Almacenamiento de imágenes en caché**
+
+Las imágenes de la consulta de todos los albumes, se esta almacenando en el caché local, mediante Glide.
+<img width="458" alt="Captura de pantalla 2023-05-10 a la(s) 5 34 42 p m" src="https://github.com/neztoring/AppMoviles/assets/42516007/72df1dda-1f02-4633-bb8f-b2426cb4bbe1">
+
 ---------
 -----
