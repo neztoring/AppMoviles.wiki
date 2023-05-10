@@ -21,7 +21,7 @@
 * [Reunion Semana 5][metting5]
 * [Reunion Semana 6][metting6]
 * [Micro-Optimizaciones][micro-optimizaciones]
-* [Diseño arquitectonico]
+* [Diseño arquitectonico][arquitectura2]
 * [Estrategia de pruebas]
 * [Documento de Pruebas]
 * [APK]
@@ -44,4 +44,5 @@
 [metting5]: https://github.com/neztoring/AppMoviles/wiki/Meeting5
 [micro-optimizaciones]: https://github.com/neztoring/AppMoviles/wiki/Micro-Otimizaciones
 [metting6]: https://github.com/neztoring/AppMoviles/wiki/Meeting6
+[arquitectura2]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura-2
 
