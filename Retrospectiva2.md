@@ -4,4 +4,6 @@ El video de la reunión se puede ver [aquí](https://uniandes-my.sharepoint.com/
 
 **Gráfico de velocidad del equipo**
 
-<img width="598" alt="Captura de pantalla 2023-05-02 a la(s) 12 56 26 p m" src="https://user-images.githubusercontent.com/42516007/235747044-81bd576d-dbc3-48c1-93d9-1f78a0f79c52.png">
+<img width="601" alt="Captura de pantalla 2023-05-10 a la(s) 4 13 29 p m" src="https://github.com/neztoring/AppMoviles/assets/42516007/d0448956-1710-445b-ac8c-de47b35d4818">
+
+**Reflexión estimación**
