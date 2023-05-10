@@ -1,5 +1,5 @@
 
-Reunión Semana # 5
+Reunión Semana # 6
 
 El día Lunes 09 de Mayo de 2023 se celebró la sexta reunión del equipo en donde se hizo seguimiento del trabajo del Sprint # 2. 
 
