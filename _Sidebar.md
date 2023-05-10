@@ -22,7 +22,7 @@
 * [Reunion Semana 6][metting6]
 * [Micro-Optimizaciones][micro-optimizaciones]
 * [Diseño arquitectonico][arquitectura2]
-* [Estrategia de pruebas]
+* [Estrategia de pruebas][estrategia2]
 * [Documento de Pruebas]
 * [APK]
 # Sprint 3
@@ -45,4 +45,4 @@
 [micro-optimizaciones]: https://github.com/neztoring/AppMoviles/wiki/Micro-Otimizaciones
 [metting6]: https://github.com/neztoring/AppMoviles/wiki/Meeting6
 [arquitectura2]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura-2
-
+[estrategia2]: https://github.com/neztoring/AppMoviles/wiki/Estrategia-Pruebas-2
