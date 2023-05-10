@@ -1,5 +1,3 @@
-## ********* BORRADOR *********
-
 Documento de estrategia de pruebas: [Estrategia de Pruebas](https://github.com/neztoring/AppMoviles/files/11359578/Estrategia.de.Pruebas.pdf)
 
 
