@@ -24,6 +24,7 @@
 * [Diseño arquitectonico][arquitectura2]
 * [Estrategia de pruebas][estrategia2]
 * [Documento de Pruebas][doc_pruebas_sprint2]
+* [Perfilamiento][perfilamiento_sprint2]
 * [APK]
 # Sprint 3
 
@@ -47,5 +48,6 @@
 [arquitectura2]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura-2
 [estrategia2]: https://github.com/neztoring/AppMoviles/wiki/Estrategia-Pruebas-2
 [doc_pruebas_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Documento-de-Pruebas-2
+[perfilamiento_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Perfilamiento-2
 
 
