@@ -25,22 +25,11 @@ Se solucionan todos los incidentes resportados en el reporte en al sección Perf
 
 
 
-**2. Identificación Manual**
+**2. Consumo de Memoria de la app**
 ---------
 -----
 
-2.1 **Cantidad innecesaria de objetos con corto tiempo de vida**
-
-2.2 **Validar el uso de ciclos externos**
-
-2.3 **Uso de funciones como filter en ligar de ciclos**
-
-
-
-
-**3. Consumo de Memoria de la app**
-
-3.1. **Almacenamiento de imágenes en caché**
+2.1. **Almacenamiento de imágenes en caché**
 
 Las imágenes de la consulta de todos los albumes, se esta almacenando en el caché local, mediante Glide.
 
