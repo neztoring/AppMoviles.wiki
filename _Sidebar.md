@@ -30,7 +30,6 @@
 * [Retrospectiva][retro_sprint2]
 * [Reunion Semana 7][metting7]
 
-[reunion_semana7]
 
 [home]: https://github.com/neztoring/AppMoviles/wiki
 [reglas]: https://github.com/neztoring/AppMoviles/wiki/Reglas-de-Trabajo
