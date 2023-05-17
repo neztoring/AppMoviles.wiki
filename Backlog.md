@@ -61,5 +61,5 @@ Adicionalmente se crearon las historias para elegir el rol que usará la aplicac
 |--|--|--|
 | HU04 | 3 puntos | Nicolas |
 | HU10 | 5 puntos | Juan Sebastian| 
-| HU15 | 5 puntos | |
+| HU15 | 5 puntos | Monica - Nestor |
 | **Total** | **13 puntos** | |
