@@ -28,6 +28,9 @@
 * [APK][apk_sprint2]
 # Sprint 3
 * [Retrospectiva][retro_sprint2]
+* [Reunion Semana 7][metting7]
+
+[reunion_semana7]
 
 [home]: https://github.com/neztoring/AppMoviles/wiki
 [reglas]: https://github.com/neztoring/AppMoviles/wiki/Reglas-de-Trabajo
@@ -52,6 +55,7 @@
 [perfilamiento_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Perfilamiento-2
 [apk_sprint2]: https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-2
 [retro_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Retrospectiva-Sprint-2
+[metting7]:https://github.com/neztoring/AppMoviles/wiki/Meeting7
 
 
 
