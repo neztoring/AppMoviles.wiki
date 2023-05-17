@@ -51,7 +51,7 @@
 [doc_pruebas_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Documento-de-Pruebas-2
 [perfilamiento_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Perfilamiento-2
 [apk_sprint2]: https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-2
-[retro_sprint2]:
+[retro_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Retrospectiva-Sprint-2
 
 
 
