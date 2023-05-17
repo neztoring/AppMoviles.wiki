@@ -51,15 +51,15 @@ Adicionalmente se crearon las historias para elegir el rol que usará la aplicac
 ### Sprint 2
 |Historia| Puntos de Usuario| Asignado |
 |--|--|--|
-| HU02 | 3 puntos | |
-| HU07 | 5 puntos | |
-| HU08 | 5 puntos | |
+| HU02 | 3 puntos |Nicolas|
+| HU07 | 5 puntos | Monica - Juan Sebastian |
+| HU08 | 5 puntos | Nestor|
 | **Total** | **13 puntos** | |
 
 ### Sprint 3
 |Historia| Puntos de Usuario| Asignado |
 |--|--|--|
-| HU04 | 3 puntos | |
+| HU04 | 3 puntos | Nicolas |
 | HU10 | 5 puntos | | 
 | HU15 | 5 puntos | |
 | **Total** | **13 puntos** | |
