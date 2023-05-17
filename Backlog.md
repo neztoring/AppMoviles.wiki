@@ -60,6 +60,6 @@ Adicionalmente se crearon las historias para elegir el rol que usará la aplicac
 |Historia| Puntos de Usuario| Asignado |
 |--|--|--|
 | HU04 | 3 puntos | Nicolas |
-| HU10 | 5 puntos | | 
+| HU10 | 5 puntos | Juan Sebastian| 
 | HU15 | 5 puntos | |
 | **Total** | **13 puntos** | |
