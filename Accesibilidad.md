@@ -41,3 +41,70 @@ Descripciones de elementos
 El texto hablado de este elemento en el que no se puede hacer clic: "Usuario Visitante" es idéntico al de otros 1 elementos.
 
 
+
+
+![screen3](https://github.com/neztoring/AppMoviles/assets/20029761/a167a53c-50fd-415e-bb83-baa39a71b59f)
+
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AppMoviles. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Contraste de la imagen
+[0,31][71,102]
+La relación de contraste de la imagen es 2.63. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #03A9F4. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste del texto
+[91,48][290,84]
+La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #03A9F4 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+Contraste del texto
+com.example.appmoviles:id/textView4
+La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #03A9F4 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+Descripciones de elementos
+[91,48][290,84]
+El texto hablado de este elemento en el que no se puede hacer clic: "Usuario Visitante" es idéntico al de otros 1 elementos.
+
+
+
+
+![screen4](https://github.com/neztoring/AppMoviles/assets/20029761/92a76d0f-fa1a-47f8-9a56-7a0bf95fa2f7)
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AppMoviles. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Etiqueta del elemento
+com.example.appmoviles:id/fragments_rv
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+Contraste de la imagen
+[0,31][71,102]
+La relación de contraste de la imagen es 2.63. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #03A9F4. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste del texto
+[91,48][183,84]
+La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #03A9F4 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+
+
+![screen5](https://github.com/neztoring/AppMoviles/assets/20029761/5bea7df1-af8b-4b7a-9dd9-859930cff9b7)
+
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AppMoviles. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Contraste de la imagen
+[0,31][71,102]
+La relación de contraste de la imagen es 2.63. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #03A9F4. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste de la imagen
+com.example.appmoviles:id/performer_image
+La relación de contraste de la imagen es 2.34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste del texto
+[91,48][183,84]
+La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #03A9F4 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+
+
+
+
+
+
