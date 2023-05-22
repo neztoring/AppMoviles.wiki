@@ -56,7 +56,7 @@
 [apk_sprint2]: https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-2
 [retro_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Retrospectiva-Sprint-2
 [metting7]:https://github.com/neztoring/AppMoviles/wiki/Meeting7
-[accesibilidad]:
+[accesibilidad]:https://github.com/neztoring/AppMoviles/wiki/Accesibilidad
 
 
 
