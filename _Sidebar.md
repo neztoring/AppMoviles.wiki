@@ -30,7 +30,7 @@
 * [Retrospectiva][retro_sprint2]
 * [Reunion Semana 7][metting7]
 * **Accesibilidad**
-* > [Revisión][accesibilidad]
+* > [Revisión][revision_accesibilidad]
 * > [Ajustes][ajustes_accesibilidad]
 
 
