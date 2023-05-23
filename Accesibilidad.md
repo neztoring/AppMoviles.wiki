@@ -22,7 +22,10 @@
 
 **2. Lint**
 
-![image](https://github.com/neztoring/AppMoviles/assets/20029761/2302465c-c314-4730-b9bc-28064b1c77f1)
+
+|Inspección Inicial| Inspección después de Ajustes|
+|--------------|-------------|
+|![image](https://github.com/neztoring/AppMoviles/assets/20029761/2302465c-c314-4730-b9bc-28064b1c77f1)|![image](https://github.com/neztoring/AppMoviles/assets/20029761/56a7eda6-2787-4430-a7bc-0c6fa9ead90e)
 
 
 
