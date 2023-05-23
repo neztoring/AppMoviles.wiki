@@ -1,5 +1,5 @@
 
-La siguiente revisión se realiza con al app **Prueba de Accesibilidad** de Google
+**1. Prueba de Accesibilidad de Google**
 
 
 ![screen1](https://github.com/neztoring/AppMoviles/assets/20029761/ca950c12-99a4-42b0-a034-0aef223420a4)
@@ -310,6 +310,10 @@ com.example.appmoviles:id/text_input_end_icon
 El texto hablado de este elemento en el que se puede hacer clic: "no marcado, Mostrar menú desplegable" es idéntico al de otros 1 elementos.
 
 
+
+**2. Lint**
+
+![image](https://github.com/neztoring/AppMoviles/assets/20029761/2302465c-c314-4730-b9bc-28064b1c77f1)
 
 
 
