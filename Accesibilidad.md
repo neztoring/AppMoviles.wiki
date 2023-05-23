@@ -118,3 +118,23 @@ La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en 
 
 
 
+![screen13](https://github.com/neztoring/AppMoviles/assets/20029761/b71c117d-ceba-4ef7-a396-92bdef6df2ab)
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AppMoviles. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Contraste de la imagen
+[0,31][71,102]
+La relación de contraste de la imagen es 2.63. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #03A9F4. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste del texto
+[91,48][309,84]
+La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #03A9F4 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+
+
+
+
+
+
+
+
