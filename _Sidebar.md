@@ -31,7 +31,7 @@
 * [Reunion Semana 7][metting7]
 * **Accesibilidad**
 * > [Revisión][accesibilidad]
-* > [Ajustes][accesibilidad]
+* > [Ajustes][ajustes_accesibilidad]
 
 
 [home]: https://github.com/neztoring/AppMoviles/wiki
@@ -58,7 +58,8 @@
 [apk_sprint2]: https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-2
 [retro_sprint2]:https://github.com/neztoring/AppMoviles/wiki/Retrospectiva-Sprint-2
 [metting7]:https://github.com/neztoring/AppMoviles/wiki/Meeting7
-[accesibilidad]:https://github.com/neztoring/AppMoviles/wiki/Accesibilidad
+[revision_accesibilidad]:https://github.com/neztoring/AppMoviles/wiki/Accesibilidad
+[ajustes_accesibilidad]:https://github.com/neztoring/AppMoviles/wiki/Ajustes-Accesibilidad
 
 
 
