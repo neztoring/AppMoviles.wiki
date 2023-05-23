@@ -29,7 +29,7 @@
 # Sprint 3
 * [Retrospectiva][retro_sprint2]
 * [Reunion Semana 7][metting7]
-* [Accesibilidad]
+* **Accesibilidad**
 * > [Revisión][accesibilidad]
 * > [Ajustes][accesibilidad]
 
