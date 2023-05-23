@@ -240,5 +240,50 @@ La relación de contraste del texto del elemento es 3.44. Esta cifra se basa en 
 
 
 
+![screen60](https://github.com/neztoring/AppMoviles/assets/20029761/6bcc0a30-c6b1-4187-9872-20c6c9a1e502)
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AppMoviles. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Etiqueta del elemento
+com.example.appmoviles:id/autoCompleteTextViewMinutes
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+Etiqueta del elemento
+com.example.appmoviles:id/autoCompleteTextViewSeconds
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+Etiqueta del elemento
+com.example.appmoviles:id/autoCompleteTextViewAlbum
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+Contraste de la imagen
+com.example.appmoviles:id/text_input_end_icon
+La relación de contraste de la imagen es 2.68. Esta relación se basa en un color de primer plano estimado de #9E9E9E y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste de la imagen
+com.example.appmoviles:id/text_input_end_icon
+La relación de contraste de la imagen es 2.68. Esta relación se basa en un color de primer plano estimado de #9E9E9E y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste de la imagen
+com.example.appmoviles:id/text_input_end_icon
+La relación de contraste de la imagen es 2.63. Esta relación se basa en un color de primer plano estimado de #03A9F4 y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+Contraste del texto
+[20,48][283,84]
+La relación de contraste del texto del elemento es 2.63. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #03A9F4 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+Contraste del texto
+com.example.appmoviles:id/button_save_track
+La relación de contraste del texto del elemento es 2.09. Esta cifra se basa en una estimación del color #FFFFFF del primer plano y del color #43BFF7 del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño.
+
+Descripciones de elementos
+com.example.appmoviles:id/text_input_end_icon
+El texto hablado de este elemento en el que se puede hacer clic: "no marcado, Mostrar menú desplegable" es idéntico al de otros 2 elementos.
+
+
+
+
+
+
 
 
