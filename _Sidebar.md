@@ -35,6 +35,7 @@
 * [Estrategia de Pruebas][estrategia3]
 * [Documento de Pruebas][doc_pruebas_sprint3]
 * [Perfilamiento][perfilamiento_sprint3]
+*[Micro-Optimizaciones][micro-optimizaciones-3]
 * [APK][apk_sprint3]
 
 
@@ -70,6 +71,7 @@
 [doc_pruebas_sprint3]:https://github.com/neztoring/AppMoviles/wiki/Documento-de-Pruebas-3
 [perfilamiento_sprint3]:https://github.com/neztoring/AppMoviles/wiki/Perfilamiento-3
 [apk_sprint3]: https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-3
+[micro-optimizaciones-3]: https://github.com/neztoring/AppMoviles/wiki/Micro-Optimizaciones-3
 
 
 
