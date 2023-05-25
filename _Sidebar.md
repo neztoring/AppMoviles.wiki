@@ -31,6 +31,11 @@
 * [Reunion Semana 7][metting7]
 * [Accesibilidad][revision_accesibilidad]
 * [Reunion Semana 8][metting8]
+* [Diseño arquitectonico][arquitectura3]
+* [Estrategia de pruebas][estrategia3]
+* [Documento de Pruebas][doc_pruebas_sprint3]
+* [Perfilamiento][perfilamiento_sprint3]
+* [APK][apk_sprint3]
 
 
 
@@ -60,6 +65,11 @@
 [metting7]:https://github.com/neztoring/AppMoviles/wiki/Meeting7
 [revision_accesibilidad]:https://github.com/neztoring/AppMoviles/wiki/Accesibilidad
 [metting8]:https://github.com/neztoring/AppMoviles/wiki/Meeting8
+[arquitectura3]: https://github.com/neztoring/AppMoviles/wiki/Diseño-Arquitectura-3
+[estrategia3]: https://github.com/neztoring/AppMoviles/wiki/Estrategia-Pruebas-3
+[doc_pruebas_sprint3]:https://github.com/neztoring/AppMoviles/wiki/Documento-de-Pruebas-3
+[perfilamiento_sprint3]:https://github.com/neztoring/AppMoviles/wiki/Perfilamiento-3
+[apk_sprint3]: https://github.com/neztoring/AppMoviles/wiki/APK-Sprint-3
 
 
 
