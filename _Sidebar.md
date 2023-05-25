@@ -35,7 +35,7 @@
 * [Estrategia de Pruebas][estrategia3]
 * [Documento de Pruebas][doc_pruebas_sprint3]
 * [Perfilamiento][perfilamiento_sprint3]
-*[Micro-Optimizaciones][micro-optimizaciones-3]
+* [Micro-Optimizaciones][micro-optimizaciones-3]
 * [APK][apk_sprint3]
 
 
