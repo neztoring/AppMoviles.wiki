@@ -1,0 +1,1 @@
+En el siguiente documento puede encontrar el reporte de perfilamiento: [ReportePerfilamiento.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/m_bajonero_uniandes_edu_co/ETQEAhinoTxHplvKDNOznXIBTKvE7VjmsWXxAIaJz2-jBg?e=lKo64f)
