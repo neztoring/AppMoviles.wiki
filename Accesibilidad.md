@@ -1,5 +1,8 @@
+**1. Demostración TalkBack**
 
-**1. Prueba de Accesibilidad de Google**
+En el siguiente [link](https://uniandes-my.sharepoint.com/:v:/g/personal/m_bajonero_uniandes_edu_co/EZoAiQQ6i41Guu6CEw1IimMBVJJ01lT0DiEKugO7sdTpxw?e=hncDhO) puede ver el video de navegación de la aplicación, usando TalkBack
+
+**2. Prueba de Accesibilidad de Google**
 
 
 |Vista Revisión| Sugerencias |Vista Modificada| Sugerencias|
@@ -21,7 +24,7 @@
 
 
 
-**2. Lint**
+**3. Lint**
 
 
 |Inspección Inicial| Inspección después de Ajustes|
